@@ -226,7 +226,8 @@ about_me:
 <!--START_SECTION:waka-->
 
 ```txt
-No activity tracked
+Other   1 hr 24 mins          ███████████████████▒░░░░░   77.42 %
+JSON    24 mins               █████▓░░░░░░░░░░░░░░░░░░░   22.58 %
 ```
 
 <!--END_SECTION:waka-->
